@@ -37,5 +37,8 @@
     "esbuild@0.28.1": true,
     "fsevents@2.3.3": true,
     "node-zopfli@2.1.4": true
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1"
   }
 }
